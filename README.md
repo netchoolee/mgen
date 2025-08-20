@@ -3,7 +3,7 @@
 This directory contains source code for the NRL Multi-Generator
 (MGEN) Test Tool Set Version 5.x.  MGEN Version 5 is based on 
 MGEN 4.2b6.  The transport classes have been abstracted and new
-features have been added.
+features have been added..
 
 Requires Protolib:
     https://www.nrl.navy.mil/itd/ncs/products/protolib
